@@ -16,7 +16,7 @@ A deterministic computer vision pipeline that segments images into coherent regi
 1. **Paint-by-Number** — quantize regions to a palette and render a numbered template.
 2. **Land Use & Cost** — label those same regions by what they are, and estimate what they would cost to work.
 
-Built by [James Kidd](https://jameskidd.ca) — B.Sc. Mathematics & Computer Science, McGill University.
+Built by [James Kidd](https://jameskidd.info) — B.Sc. Mathematics & Computer Science, McGill University.
 
 ---
 
