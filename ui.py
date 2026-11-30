@@ -1,7 +1,6 @@
 """Gradio interface: paint-by-number templates and land-use cost estimation."""
 
 import gradio as gr
-from pathlib import Path
 
 from pipeline import run_pipeline
 from land_use import (
@@ -13,7 +12,6 @@ from land_use import (
 from segmenters import INTERCHANGEABLE
 from siting import PLAN_TABLE_HEADERS, run_siting
 
-CSS = (Path(__file__).parent / "style.css").read_text()
 
 DESCRIPTION = """
 # Region Segmentation Toolkit
@@ -374,7 +372,7 @@ def _siting_tab() -> None:
 
 
 def build_ui() -> gr.Blocks:
-    with gr.Blocks(title="Region Segmentation Toolkit", css=CSS) as demo:
+    with gr.Blocks(title="Region Segmentation Toolkit") as demo:
         gr.Markdown(DESCRIPTION)
 
         with gr.Tabs():
