@@ -24,7 +24,7 @@ them. **Incremental Siting** asks the SimCity question — given the roads and
 structures that already exist, where do we add next, and what does connecting
 it cost?
 
-*Built by [James Kidd](https://jameskidd.ca)*
+*Built by [James Kidd](https://jameskidd.info)*
 """
 
 LAND_USE_INTRO = """
