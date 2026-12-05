@@ -20,6 +20,25 @@ Built by [James Kidd](https://jameskidd.info) — B.Sc. Mathematics & Computer S
 
 ---
 
+## Run it locally
+
+Needs Python 3.10 or newer and git. From a fresh clone:
+
+```bash
+git clone https://github.com/james-kidd/pbn-gradio
+cd pbn-gradio
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python app.py
+```
+
+Open `http://127.0.0.1:7860`. The app listens on this machine only. To use another port or to share it on your
+network, set `GRADIO_SERVER_PORT=8000` or `GRADIO_SERVER_NAME=0.0.0.0` before `python app.py`.
+
+`./smoke.sh` runs the same check CI runs: it starts the app, waits for it to answer, and stops it.
+
+---
+
 ## Toolkit architecture
 
 The modules are layered so that applications are swappable and the bottom layer can be replaced with real geodata without touching anything above it.
@@ -387,12 +406,7 @@ The honest summary: this makes a good **feature and interpretability layer** for
 
 ## Local Development
 
-```bash
-pip install -r requirements.txt
-python app.py
-```
-
-Launches a Gradio interface on `http://localhost:7860`.
+See [Run it locally](#run-it-locally) at the top.
 
 ---
 
