@@ -8,4 +8,6 @@ CSS = (Path(__file__).parent / "style.css").read_text()
 demo = build_ui()
 
 if __name__ == "__main__":
-    demo.launch(css=CSS, server_name="0.0.0.0", server_port=7860)
+    # No server_name or server_port here: Gradio reads GRADIO_SERVER_NAME and GRADIO_SERVER_PORT itself.
+    # Unset, it listens on 127.0.0.1:7860 (this machine only). Hugging Face Spaces sets its own values.
+    demo.launch(css=CSS)

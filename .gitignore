@@ -10,3 +10,4 @@ flagged/
 images/*
 !images/raw/
 !images/raw/**
+smoke.log
